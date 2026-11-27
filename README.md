@@ -11,8 +11,6 @@ Databend 项目地址： https://github.com/datafuselabs/databend
 
 如果对课程有建议或是想参与进来，也可以提 issue 交流。
 
-![](img/学习二维码.png)
-
 ## 课程同步地址：
 - 腾讯会议：  https://meeting.tencent.com/dm/dOCkBrbQZtKx  腾讯会议：974-4046-2341
 - PPT发布： https://github.com/wubx/rust-in-databend
